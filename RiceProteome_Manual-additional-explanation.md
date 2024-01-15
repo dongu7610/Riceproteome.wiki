@@ -26,3 +26,7 @@ In the case of Fragpipe(LFQ).
 
 
 'Protein','Protein ID','Entry Name','Gene','Protein Length','Coverage','Description'
+
+## 4. example 'Design'
+
+The path of the sample design is "Samples/PXD008069_LFQexperiment_design.tsv" and is connected to "Samples/1. proteinGroups_2018Y_Rice leaves (MSP1)_Label-free.txt"
